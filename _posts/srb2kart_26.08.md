@@ -1,7 +1,7 @@
 ---
 title: "SRB2Kart's 2nd runtime upgrade"
 excerpt: "Quite a while ago, I made a PR about an upgrade to freedesktop 25.08. And now, it was time for 26.08!"
-coverImage: "/assets/blog/srb2kartruntimeupdate/kart.png"
+coverImage: "/assets/blog/srb2kartruntimeupgrade_2/82821980-5620bd00-9ea5-11ea-9eec-2835ebb2a262.png"
 date: "2026-12-13"
 author:
   name: Anirudh Sevugan
