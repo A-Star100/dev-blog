@@ -7,7 +7,7 @@ author:
   name: Anirudh Sevugan
   picture: "/assets/blog/authors/anirudh.png"
 ogImage:
-  url: "/assets/blog/srb2kartruntimeupdate/kart.png"
+  url: "/assets/blog/srb2kartruntimeupgrade_2/82821980-5620bd00-9ea5-11ea-9eec-2835ebb2a262.png"
 ---
 
 Quite a while ago, I made a PR about an upgrade to freedesktop 25.08.
